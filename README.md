@@ -1,2 +1,2 @@
-# refactored-octo-guide
+# Teaching material
 Material_DQ
